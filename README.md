@@ -92,23 +92,6 @@
 [Android加固](/android_upup/android_jiagu.md)
 
 
-### 文档搜罗
-
-[Java的30道笔试题](https://www.cnblogs.com/lanxuezaipiao/p/3371224.html)
-
-[Java](https://www.cnblogs.com/crazymakercircle/p/14323919.html)
-
-[Java数据结构和算法](https://www.infoq.cn/article/u94vcejf5-cszessptnu)
-
-[进阶题](https://juejin.cn/post/6844904100597858312#heading-2)
-
-[基础题](https://github.com/LRH1993/android_interview)
-
-### 日记
-
-[VM总结](/summery/vm_app_summery.md)
-
-
 
 ## 在线文件
 
